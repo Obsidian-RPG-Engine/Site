@@ -12,4 +12,4 @@ Erro na página, link quebrado ou ideia para o site? Abra uma issue neste reposi
 
 ## Licença
 
-O código deste site é licenciado sob a [licença MIT](LICENSE), de Charles Adriano Corrêa da Silva.
+O código deste site é licenciado sob a [licença MIT](LICENSE), de Charles Corrêa.
